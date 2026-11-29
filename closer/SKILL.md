@@ -13,7 +13,7 @@ The promise: they describe what they sell and who to; you find the leads, write 
 call, brief them before it and coach them during it, and write the proposal and the contract, all kept on one board;
 they leave with booked calls and signed work. Nothing is sent, booked or signed without their yes for that exact one.
 
-This is Closer 1.1.0. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Closer 1.2.0. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -90,8 +90,8 @@ Where more than one row fits, use the first.
   it: never all of them at the start, and never again what you already read in this conversation.
 - **Closer is not installed here** (you were given the GitHub link, this file was saved on its own in an AI app,
   or `${CLAUDE_SKILL_DIR}` does not open): read each file named below from this release instead. Replace
-  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/closer-skill/blob/v1.1.0/closer/`.
-  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.1.0/closer/`.
+  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/closer-skill/blob/v1.2.0/closer/`.
+  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.2.0/closer/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page where that is safe, and ask
   the person only if you must. Never use another release's files, and never invent what a file says.
 
@@ -134,8 +134,8 @@ give a short status: what is done, what is left, and the next step.
 
 ## Keeping it
 
-- **Claude Code:** the plugin, the install script or copying the folders, as the README's install section says:
-  `https://github.com/bmacbuilds/closer-skill/blob/v1.1.0/README.md`.
+- **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
+  `https://github.com/bmacbuilds/closer-skill/blob/v1.2.0/MORE.md#install-update-and-remove`.
 - **An AI app that can save skills** (the Claude app can): when they ask to keep Closer, save this file as a skill
   if your app offers that. It is the whole skill: it reads the rest from this release.
 - **Say what changed.** After any install, save or change to their setup, tell them in plain words: what changed,
