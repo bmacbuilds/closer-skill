@@ -17,8 +17,8 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/closer-skill/blob/v1.3.0/closer/commands/proposal-writer/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.3.0/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/closer-skill/blob/v1.4.0/closer/commands/proposal-writer/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.4.0/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **No code and no internet here** (a chat with no tools): say so once, then do what you can from what the person
   gives you, in full in your reply. Never fill in from memory a tool's result, a search's finding, or a number you
@@ -27,7 +27,7 @@ command does only this, for a person who wants just this.
   its web and email addresses end in `.example`, which reaches no one. They are never facts about anyone, and never
   lines to copy into a real email.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Closer's main skill
-  (`${CLAUDE_SKILL_DIR}/../closer/SKILL.md`, or `https://github.com/bmacbuilds/closer-skill/blob/v1.3.0/closer/SKILL.md`
+  (`${CLAUDE_SKILL_DIR}/../closer/SKILL.md`, or `https://github.com/bmacbuilds/closer-skill/blob/v1.4.0/closer/SKILL.md`
   when it is not installed).
 
 What the person asked for is what they wrote with this command (in Claude Code, also here: $ARGUMENTS).

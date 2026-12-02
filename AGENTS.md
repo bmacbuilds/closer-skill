@@ -1,6 +1,6 @@
 # Closer
 
-**Eleven commands that run a small sales team: leads found from public listings with the gap you fix, cold email drafted for your yes, follow-ups until a call is booked, the call on your calendar, a brief on the prospect, a coach during the call, the proposal and the contract, every email and call logged on one board, quiet deals won back and the month forecast.** Free and open source, for Claude and ChatGPT. Version 1.3.0.
+**Eleven commands that run a small sales team: leads found from public listings with the gap you fix, cold email drafted for your yes, follow-ups until a call is booked, the call on your calendar, a brief on the prospect, a coach during the call, the proposal and the contract, every email and call logged on one board, quiet deals won back and the month forecast.** Free and open source, for Claude and ChatGPT. Version 1.4.0.
 
 ## Use it right here
 
@@ -12,7 +12,7 @@ Paste this link into Claude or ChatGPT, then pick one, or say what you want in y
 4. **Show me what Closer can do.**
 
 Closer's instructions are one plain text file, if you want to read them first:
-https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.3.0/closer/SKILL.md
+https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.4.0/closer/SKILL.md
 
 No sign-up, no install and nothing sent to us.
 
