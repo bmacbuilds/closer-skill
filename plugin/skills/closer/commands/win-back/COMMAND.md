@@ -13,6 +13,8 @@ argument-hint: "[list | draft <deal>]"
 
 # Win back the deals that went quiet
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/closer-skill
+
 "Not now" is not "no". Win-Back remembers who said not now and comes back once, at the right
 time, with a reason to talk. It never chases anyone who said no.
 

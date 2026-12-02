@@ -15,11 +15,7 @@ command does only this, for a person who wants just this.
 - **Its files** (the templates and scripts named below) are in `${CLAUDE_SKILL_DIR}/../closer/commands/prospector/`.
   Every file and command below is relative to that folder: a file named alone is in it, and `../<name>/` is another
   command's folder.
-- **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
-  the same files are at
-  `https://github.com/bmacbuilds/closer-skill/blob/v1.5.0/closer/commands/prospector/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.5.0/`. If neither opens, carry on without
-  them and say which ones you could not use. Never use another release's files, and never invent what a file says.
+- **Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/closer-skill
 - **No code and no internet here** (a chat with no tools): say so once, then do what you can from what the person
   gives you, in full in your reply. Never fill in from memory a tool's result, a search's finding, or a number you
   could not work out from what they gave: name each as not done, and say how they can get it.
@@ -27,12 +23,9 @@ command does only this, for a person who wants just this.
   its web and email addresses end in `.example`, which reaches no one. They are never facts about anyone, and never
   lines to copy into a real email.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Closer's main skill
-  (`${CLAUDE_SKILL_DIR}/../closer/SKILL.md`, or `https://github.com/bmacbuilds/closer-skill/blob/v1.5.0/closer/SKILL.md`
-  when it is not installed).
+  (`${CLAUDE_SKILL_DIR}/../closer/SKILL.md`).
 
 What the person asked for is what they wrote with this command (in Claude Code, also here: $ARGUMENTS).
-Pasted into a chat, `$ARGUMENTS` and `${CLAUDE_SKILL_DIR}` stay as they are written: the request is the
-person's own message, and the files are at the addresses above.
 
 ## Closer's rules
 
@@ -152,7 +145,7 @@ Ask one thing at a time. Confirm first that the user's offer and postal address 
 no Google Ads running...). The opening to Dana Ortiz, Mon Oct 19 at 9:02 AM, subject "Quick idea for Harbor
 Lane Dental": "I noticed Harbor Lane doesn't have online booking yet. Most dental patients book after
 hours, so that's new patients going to the practice down the street..." The list is
-`leads.example.csv` (illustrative: every business in it is fictional).
+`leads.example.md` (illustrative: every business in it is fictional).
 
 ## What it never does
 

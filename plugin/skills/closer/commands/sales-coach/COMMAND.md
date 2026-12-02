@@ -15,6 +15,8 @@ argument-hint: "[listen | card <objection> | review]"
 
 # Coach me through a sales call
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/closer-skill
+
 The coach sits beside the user on a live call, reads the captions as they appear, and answers one
 question the whole time: what do I say next? It never speaks on the call. It only shows the user a card.
 

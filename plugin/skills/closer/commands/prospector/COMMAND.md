@@ -15,6 +15,8 @@ argument-hint: "[find <who> in <where> | bring <name> | draft <contact>]"
 
 # Find new leads and write the outreach
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/closer-skill
+
 The Prospector fills the top of the board. It finds businesses that need what the user sells,
 proves why from their own website, and writes the first email; or it takes a lead the user already
 knows and writes theirs. It never sends anything itself.
@@ -90,7 +92,7 @@ Ask one thing at a time. Confirm first that the user's offer and postal address 
 no Google Ads running...). The opening to Dana Ortiz, Mon Oct 19 at 9:02 AM, subject "Quick idea for Harbor
 Lane Dental": "I noticed Harbor Lane doesn't have online booking yet. Most dental patients book after
 hours, so that's new patients going to the practice down the street..." The list is
-`leads.example.csv` (illustrative: every business in it is fictional).
+`leads.example.md` (illustrative: every business in it is fictional).
 
 ## What it never does
 

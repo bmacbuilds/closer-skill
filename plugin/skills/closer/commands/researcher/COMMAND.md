@@ -14,6 +14,8 @@ argument-hint: "<contact>"
 
 # Research a prospect before the call
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/closer-skill
+
 Five minutes of reading turns a cold call into a conversation. The Researcher reads what the business
 says about itself and gives the user three true things to talk about and the right questions to ask.
 

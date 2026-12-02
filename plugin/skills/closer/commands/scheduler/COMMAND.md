@@ -13,6 +13,8 @@ argument-hint: "[parse <reply> | free | book <contact> <time>]"
 
 # Put the call on my calendar
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/closer-skill
+
 The moment someone says yes to a call, the Scheduler gets it on both calendars before the moment
 passes. One booked call is worth more than ten more follow-ups.
 

@@ -14,6 +14,8 @@ argument-hint: "[month YYYY-MM | rates | health]"
 
 # Forecast what I will close
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/closer-skill
+
 The Forecaster answers the question every owner asks on Monday: how much money is actually coming in
 this month? It shows its working, so the number can be trusted or argued with.
 

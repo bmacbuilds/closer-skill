@@ -13,6 +13,8 @@ argument-hint: "[draft <deal> | pdf <deal> | signed <deal>]"
 
 # Write the contract
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/closer-skill
+
 The Contract Writer closes the loop the same day: the call ends, the agreement goes out within the
 hour while they still remember why they said yes.
 

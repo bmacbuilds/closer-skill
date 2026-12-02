@@ -13,6 +13,8 @@ argument-hint: "<deal>"
 
 # Write the proposal
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/closer-skill
+
 A proposal that arrives the same afternoon, in the customer's own words, with a clear price and one
 recommended option, gets signed. One that arrives next week with five options does not.
 

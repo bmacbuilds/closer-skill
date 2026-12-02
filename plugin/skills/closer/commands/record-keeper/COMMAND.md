@@ -14,6 +14,8 @@ argument-hint: "[sync | timeline <contact> | call <contact>]"
 
 # Log every email and call
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/closer-skill
+
 The Record Keeper keeps the board true without anyone typing into it. Every email in and out and
 every call ends up in `closer/pipeline.json` (the schema `/closer-pipeline` owns), once.
 

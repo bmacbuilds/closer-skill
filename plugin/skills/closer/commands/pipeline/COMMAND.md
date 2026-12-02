@@ -14,6 +14,8 @@ argument-hint: "[board | show <deal> | move <deal> <stage>]"
 
 # Keep every deal on one board
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/closer-skill
+
 The board every other Closer command reads and writes. It replaces the CRM: one JSON file in the
 user's project, no account, no seats, no monthly bill.
 

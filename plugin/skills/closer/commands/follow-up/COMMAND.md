@@ -14,6 +14,8 @@ argument-hint: "[due | draft <contact> | reply <contact>]"
 
 # Follow up until a call is booked
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/closer-skill
+
 Most deals are lost to silence, not to "no". This command makes sure nobody is forgotten and nobody
 is pestered. It drafts; it never sends by itself.
 

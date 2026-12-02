@@ -11,7 +11,7 @@ Part of the Ownbox Free Skills Library: https://www.ownbox.io/free-skills
 3. **Write a proposal or a contract.** Say who it is for and what you are offering. It drafts; nothing is sent until you say yes.
 4. **Show me what Closer can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.5.0/closer/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.5.1/closer/SKILL.md
 
 **What it sends:** nothing to us. Closer has no server, no account, no analytics and no tracking.
 
