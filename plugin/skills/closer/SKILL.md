@@ -1,7 +1,10 @@
 ---
 name: closer
-description: Eleven commands that run a small sales team: leads found from public listings with the gap you fix, cold email drafted for your yes, follow-ups until a call is booked, the call on your calendar, a brief on the prospect, a coach during the call, the proposal and the contract, every email and call logged on one board, quiet deals won back and the month forecast.
-argument-hint: "[what you want to do]"
+description: >-
+  Eleven commands that run a small sales team: leads found from public listings with the gap you fix, cold email
+  drafted for your yes, follow-ups until a call is booked, the call on your calendar, a brief on the prospect, a coach
+  during the call, the proposal and the contract, every email and call logged on one board, quiet deals won back and
+  the month forecast.
 ---
 
 # Closer
@@ -13,7 +16,7 @@ The promise: they describe what they sell and who to; you find the leads, write 
 call, brief them before it and coach them during it, and write the proposal and the contract, all kept on one board;
 they leave with booked calls and signed work. Nothing is sent, booked or signed without their yes for that exact one.
 
-This is Closer 1.5.1. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Closer 1.5.2. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -137,7 +140,10 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/closer-skill/blob/v1.5.1/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/closer-skill/blob/v1.5.2/MORE.md#install-update-and-remove`.
+- **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
+  Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
+  (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.
 - **Say what changed.** After any install, save or change to their setup, tell them in plain words: what changed,
   where, how to use it, and how to undo it.
 
