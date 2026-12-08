@@ -13,7 +13,7 @@
     python3 leads.py rank --csv leads.csv --offer "booking-ready websites"
     python3 leads.py add --top 10 --value 2500 --today 2026-10-19
     python3 leads.py bring --who "Maria Chen" --company "Oak Street Bakery" --email maria@oakstreetbakery.example \
-        --where "United States" --value 300
+        --where "United States" --value 3600
     python3 leads.py draft --contact dana-harbor-lane
     python3 leads.py record --contact dana-harbor-lane --text-file /tmp/opening.txt --approval "yes" --at 2026-10-19T09:02
 
@@ -332,12 +332,12 @@ def main(argv=None):
     s = sub.add_parser("add")
     s.add_argument("--leads", default=LEADS_FILE)
     s.add_argument("--top", type=int, default=10)
-    s.add_argument("--value", type=float, default=0)
+    s.add_argument("--value", type=float, default=0, help="its first year: $300 a month is 3600")
     s.add_argument("--today")
     s = sub.add_parser("bring")
     for k in ("who", "company", "email", "website", "where", "why", "title"):
         s.add_argument("--" + k)
-    s.add_argument("--value", type=float, default=0)
+    s.add_argument("--value", type=float, default=0, help="its first year: $300 a month is 3600")
     s.add_argument("--own-deal", action="store_true",
                    help="the business already has a deal: give this person a deal of their own")
     s.add_argument("--today")

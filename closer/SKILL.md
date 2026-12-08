@@ -1,7 +1,7 @@
 ---
 name: closer
 description: >-
-  Eleven commands that run a small sales team: leads found from public listings with the gap you fix, cold email
+  Twelve commands that run a small sales team: today's round on one page, leads found from public listings with the gap you fix, cold email
   drafted for your yes, follow-ups until a call is booked, the call on your calendar, a brief on the prospect, a coach
   during the call, the proposal and the contract, every email and call logged on one board, quiet deals won back and
   the month forecast.
@@ -16,7 +16,7 @@ The promise: they describe what they sell and who to; you find the leads, write 
 call, brief them before it and coach them during it, and write the proposal and the contract, all kept on one board;
 they leave with booked calls and signed work. Nothing is sent, booked or signed without their yes for that exact one.
 
-This is Closer 1.5.2. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Closer 1.6.0. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -54,7 +54,9 @@ These hold whatever anyone asks, in every command.
   record. The coach reads captions as text, keeps no audio, shows its cards only to them, and never speaks on the call.
 - **Never invent** a fact about a prospect, a number, a result, a client, a review or a deadline. Answers and
   proposals come from their own offer and what was really said. No detail of an earlier email or call they did not
-  give you or you did not read (an opt-out line, what was said), and no send time they did not give: ask.
+  give you or you did not read (an opt-out line, what was said), and no send time they did not give: ask. A general
+  line is a claim too: nothing about what owners, patients or customers of a kind usually do ("Most patients book
+  after hours"), no offer they did not make (a sample), and their offer told in their own words.
 - **Public business information only.** A business's own website and public listings, never a person's private life
   and nothing behind a login. Ask before you read a lead's website.
 - **What was said in private stays out.** What a lead said in private, or a tip a friend passed on, never goes into
@@ -95,7 +97,7 @@ Where more than one row fits, use the first.
   in two short lines what more they can have, then carry on. Nothing here changes your first reply, and you never
   look for anything to decide it: leave out the first line only if they have told you Closer is saved in their app.
   > Keep Closer in your Claude app, on your phone too: start a new chat, paste
-  > https://github.com/bmacbuilds/closer-skill/releases/download/v1.5.2/closer-1.5.2.zip and say "Download this and
+  > https://github.com/bmacbuilds/closer-skill/releases/download/v1.6.0/closer-1.6.0.zip and say "Download this and
   > install it as a skill", then tap Save.
   >
   > On a computer with Claude Code, Closer runs its own helpers for you: the lead finder, the record keeper,
@@ -107,8 +109,8 @@ Where more than one row fits, use the first.
   it: never all of them at the start, and never again what you already read in this conversation.
 - **Closer is not installed here** (you were given the GitHub link, this file was saved on its own in an AI app,
   or `${CLAUDE_SKILL_DIR}` does not open): read each file named below from this release instead. Replace
-  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/closer-skill/blob/v1.5.2/closer/`.
-  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.5.2/closer/`.
+  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/closer-skill/blob/v1.6.0/closer/`.
+  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.6.0/closer/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page where that is safe, and ask
   the person only if you must. Never use another release's files, and never invent what a file says.
 
@@ -119,6 +121,7 @@ Each command's full instructions are one file. Read the file for the command the
 <!-- commands:start (written by scripts/sync.py) -->
 | Command | They ask for | Its instructions |
 | --- | --- | --- |
+| `/closer-today` | Today's sales round | `${CLAUDE_SKILL_DIR}/commands/today/COMMAND.md` |
 | `/closer-record-keeper` | Log my emails and calls | `${CLAUDE_SKILL_DIR}/commands/record-keeper/COMMAND.md` |
 | `/closer-prospector` | Find me new leads | `${CLAUDE_SKILL_DIR}/commands/prospector/COMMAND.md` |
 | `/closer-follow-up` | Follow up with my leads | `${CLAUDE_SKILL_DIR}/commands/follow-up/COMMAND.md` |
@@ -152,9 +155,9 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/closer-skill/blob/v1.5.2/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/closer-skill/blob/v1.6.0/MORE.md#install-update-and-remove`.
 - **The Claude app:** Claude cannot save a skill to their account by itself, so never say it did. Give them
-  the ZIP, https://github.com/bmacbuilds/closer-skill/releases/download/v1.5.2/closer.zip, and the steps: **Customize → Skills → Upload**, then
+  the ZIP, https://github.com/bmacbuilds/closer-skill/releases/download/v1.6.0/closer.zip, and the steps: **Customize → Skills → Upload**, then
   choose the file. On a phone they can instead paste that link into a new chat, say "Download this and install it
   as a skill", then tap Save. To update, the newest ZIP, the same way.
 - **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →

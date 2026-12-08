@@ -17,8 +17,8 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/closer-skill/blob/v1.5.2/closer/commands/record-keeper/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.5.2/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/closer-skill/blob/v1.6.0/closer/commands/record-keeper/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.6.0/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **No code and no internet here** (a chat with no tools): say so once, then do what you can from what the person
   gives you, in full in your reply. Never fill in from memory a tool's result, a search's finding, or a number you
@@ -27,7 +27,7 @@ command does only this, for a person who wants just this.
   its web and email addresses end in `.example`, which reaches no one. They are never facts about anyone, and never
   lines to copy into a real email.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Closer's main skill
-  (`${CLAUDE_SKILL_DIR}/../closer/SKILL.md`, or `https://github.com/bmacbuilds/closer-skill/blob/v1.5.2/closer/SKILL.md`
+  (`${CLAUDE_SKILL_DIR}/../closer/SKILL.md`, or `https://github.com/bmacbuilds/closer-skill/blob/v1.6.0/closer/SKILL.md`
   when it is not installed).
 - **Another command's work.** When they ask for something another Closer command does, read that command's
   instructions, `${CLAUDE_SKILL_DIR}/../closer/commands/<its name>/COMMAND.md` (the same path in this release when
@@ -60,7 +60,9 @@ These hold whatever anyone asks, here as in every Closer command.
   record. The coach reads captions as text, keeps no audio, shows its cards only to them, and never speaks on the call.
 - **Never invent** a fact about a prospect, a number, a result, a client, a review or a deadline. Answers and
   proposals come from their own offer and what was really said. No detail of an earlier email or call they did not
-  give you or you did not read (an opt-out line, what was said), and no send time they did not give: ask.
+  give you or you did not read (an opt-out line, what was said), and no send time they did not give: ask. A general
+  line is a claim too: nothing about what owners, patients or customers of a kind usually do ("Most patients book
+  after hours"), no offer they did not make (a sample), and their offer told in their own words.
 - **Public business information only.** A business's own website and public listings, never a person's private life
   and nothing behind a login. Ask before you read a lead's website.
 - **What was said in private stays out.** What a lead said in private, or a tip a friend passed on, never goes into

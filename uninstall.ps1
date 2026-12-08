@@ -1,6 +1,6 @@
 # Removes Closer on Windows: only the skill folders our installer marked as ours. Nothing you made with it is ever touched.
 $ErrorActionPreference = "Stop"
-$Commands = @("record-keeper", "prospector", "follow-up", "sales-coach", "contract-writer", "researcher", "scheduler", "pipeline", "proposal-writer", "win-back", "forecaster")   # written by scripts/sync.py from skill.json
+$Commands = @("today", "record-keeper", "prospector", "follow-up", "sales-coach", "contract-writer", "researcher", "scheduler", "pipeline", "proposal-writer", "win-back", "forecaster")   # written by scripts/sync.py from skill.json
 $removed = 0
 foreach ($base in "closer", "bmac-closer") {
   foreach ($name in @($base) + @($Commands | ForEach-Object { "$base-$_" })) {

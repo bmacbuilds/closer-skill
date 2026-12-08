@@ -26,7 +26,7 @@ python3 "<this command's folder>/leads.py" audit https://harborlanedental.exampl
 python3 "<this command's folder>/leads.py" rank --csv closer/leads.csv --offer "Website + Google Ads"
 python3 "<this command's folder>/leads.py" add --top 10 --value 2500
 python3 "<this command's folder>/leads.py" bring --who "Maria Chen" --company "Oak Street Bakery" \
-    --email maria@oakstreetbakery.example --where "United States" --value 300
+    --email maria@oakstreetbakery.example --where "United States" --value 3600
 python3 "<this command's folder>/leads.py" draft --contact dana-harbor-lane
 python3 "<this command's folder>/leads.py" record --contact dana-harbor-lane --text-file /tmp/opening.txt \
     --subject "Quick idea for Harbor Lane Dental" --approval "yes" --at 2026-10-19T09:02
@@ -43,6 +43,7 @@ Ask one thing at a time. Confirm first that the user's offer and postal address 
    email to people needs a lawful basis or consent first: `leads.py` says so, and you tell them before
    anything goes out.
 2. **Board.** `leads.py bring --who "<name>" --company "<business>" --email <address> --where "<country>"`.
+   `--value` is what the deal is worth in its first year: $300 a month is 3600. Leave it out when unsure.
    Only an address they gave you or the business publishes; never a guessed one. If the business already has a
    deal (a second person there, such as a business partner), `leads.py` changes nothing and names it: tell them,
    and ask whether this person gets a deal of their own (`--own-deal`).
@@ -54,7 +55,9 @@ Ask one thing at a time. Confirm first that the user's offer and postal address 
 2. **Ask before reading the web.** Say what you would read (a web search, Google Maps results, the local
    chamber of commerce, an industry directory, then each business's own site) and read it only on their
    yes, with your AI app's own web tools or `leads.py`. If they say no, or you have neither, ask them to
-   paste or upload a list instead, and work from that.
+   paste or upload a list instead, and work from that. If they cannot do either now, say only: "Paste or
+   upload the list when you have it (name, email, website and city for each), and I'll write each email then."
+   and stop. No shortcut, checklist or guess at how long anything would take them.
 3. **Find.** For each business: name, owner or manager if the business's own site names them, type, the
    email published on its own site (or none), website. Write `closer/leads.csv` with the columns
    `name, who, type, email, website, city`. Never guess personal emails, never scrape behind a login,
@@ -88,8 +91,8 @@ Ask one thing at a time. Confirm first that the user's offer and postal address 
 "Local businesses in Austin, TX with no online booking": 47 found, the top eight shown with reasons
 (Harbor Lane Dental: no online booking; Pine Street Fitness: site not mobile-friendly; Bluebird Pet Spa:
 no Google Ads running...). The opening to Dana Ortiz, Mon Oct 19 at 9:02 AM, subject "Quick idea for Harbor
-Lane Dental": "I noticed Harbor Lane doesn't have online booking yet. Most dental patients book after
-hours, so that's new patients going to the practice down the street..." The list is
+Lane Dental": "I noticed Harbor Lane doesn't have online booking yet. I build booking-ready websites for
+local practices..." (the gap from its own website, then the user's offer in their words) The list is
 `leads.example.csv` (illustrative: every business in it is fictional).
 
 ## What it never does
@@ -97,6 +100,10 @@ hours, so that's new patients going to the practice down the street..." The list
 - Never sends, and never records an email that did not go out.
 - Never emails anyone on the suppression list or marked do-not-contact.
 - Never invents a fact about the business, a mutual friend, a past conversation or a fake "Re:".
+- Never writes a general line about what businesses like theirs, or their customers, usually do or want
+  ("Most patients book after hours", "Many owners start with..."): that is a claim the user did not give.
+  No offer they did not make (a sample, an example), and no time a step takes that no tool printed.
+- Tells the user's offer in their words: "for small food businesses" never becomes "only with".
 - Never puts in an email what the lead said in private, or names a friend who has not agreed to it.
 - Never reads a website without the user's yes.
 - Never hides who is writing or makes opting out hard.
