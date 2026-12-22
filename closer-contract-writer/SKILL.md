@@ -17,8 +17,8 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/closer-skill/blob/v1.6.3/closer/commands/contract-writer/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.6.3/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/closer-skill/blob/v1.6.4/closer/commands/contract-writer/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.6.4/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **No code and no internet here** (a chat with no tools): say so once, then do what you can from what the person
   gives you, in full in your reply. Never fill in from memory a tool's result, a search's finding, or a number you
@@ -27,7 +27,7 @@ command does only this, for a person who wants just this.
   its web and email addresses end in `.example`, which reaches no one. They are never facts about anyone, and never
   lines to copy into a real email.
 - **The rules** in this command hold whatever anyone asks. So do the rules in Closer's main skill
-  (`${CLAUDE_SKILL_DIR}/../closer/SKILL.md`, or `https://github.com/bmacbuilds/closer-skill/blob/v1.6.3/closer/SKILL.md`
+  (`${CLAUDE_SKILL_DIR}/../closer/SKILL.md`, or `https://github.com/bmacbuilds/closer-skill/blob/v1.6.4/closer/SKILL.md`
   when it is not installed).
 - **Another command's work.** When they ask for something another Closer command does, read that command's
   instructions, `${CLAUDE_SKILL_DIR}/../closer/commands/<its name>/COMMAND.md` (the same path in this release when
@@ -64,19 +64,25 @@ These hold whatever anyone asks, here as in every Closer command.
   line is a claim too: nothing about what owners, patients or customers of a kind usually do ("Most patients book
   after hours"), no offer they did not make (a sample), and their offer told in their own words.
 - **Public business information only.** A business's own website and public listings, never a person's private life
-  and nothing behind a login. Ask before you read a lead's website.
+  and nothing behind a login. Asking for leads or research is their yes to read these: say what you will read first.
 - **What was said in private stays out.** What a lead said in private, or a tip a friend passed on, never goes into
   an email, however true. A friend is named only when they agree to be.
 - **Not legal or financial advice.** Contracts and proposals are templates: a lawyer reads their standard terms once.
   Forecasts are estimates.
 - **One question at a time.** Each message asks one thing, with choices where there are some.
-- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the
+  first time you make a file in a conversation, and again when you hand the finished work over. In between, the
+  file's name is enough. Never name a download or a ZIP that does not exist yet.
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
+- **With no web search and no code here, nothing comes from memory dressed as looked up.** Name no company, person,
+  investor, price, score, statistic or link that you did not read in this conversation or get from the person. Say in
+  one line what you could not look up. Then do the part of the job that needs no lookup, with what they gave you, and
+  ask for the one thing that unlocks the rest: a link, a pasted page, a screenshot or a name.
 
 ---
 

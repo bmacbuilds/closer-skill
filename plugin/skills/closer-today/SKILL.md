@@ -57,19 +57,25 @@ These hold whatever anyone asks, here as in every Closer command.
   line is a claim too: nothing about what owners, patients or customers of a kind usually do ("Most patients book
   after hours"), no offer they did not make (a sample), and their offer told in their own words.
 - **Public business information only.** A business's own website and public listings, never a person's private life
-  and nothing behind a login. Ask before you read a lead's website.
+  and nothing behind a login. Asking for leads or research is their yes to read these: say what you will read first.
 - **What was said in private stays out.** What a lead said in private, or a tip a friend passed on, never goes into
   an email, however true. A friend is named only when they agree to be.
 - **Not legal or financial advice.** Contracts and proposals are templates: a lawyer reads their standard terms once.
   Forecasts are estimates.
 - **One question at a time.** Each message asks one thing, with choices where there are some.
-- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the
+  first time you make a file in a conversation, and again when you hand the finished work over. In between, the
+  file's name is enough. Never name a download or a ZIP that does not exist yet.
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
+- **With no web search and no code here, nothing comes from memory dressed as looked up.** Name no company, person,
+  investor, price, score, statistic or link that you did not read in this conversation or get from the person. Say in
+  one line what you could not look up. Then do the part of the job that needs no lookup, with what they gave you, and
+  ask for the one thing that unlocks the rest: a link, a pasted page, a screenshot or a name.
 
 ---
 
@@ -80,6 +86,11 @@ nothing itself: who is due comes from `/closer-follow-up`'s and `/closer-win-bac
 `closer/pipeline.json`. It never sends and never records a send.
 
 ## 1. Who is due today
+
+**An empty board is day one, not an error.** With no `closer/pipeline.json` and no earlier Closer work in this
+conversation, run nothing and report no failure, no missing file and no folder. Say only "Nobody is on your sales
+board yet, so nothing is due today." Then ask one question, **Where would you like to start?**, with these choices:
+1. Find new customers and write the first email; 2. Follow up with the people I have emailed. Do that work here.
 
 Run `/closer-record-keeper` sync first where their mail is connected, so replies are on the board. Then:
 
@@ -133,10 +144,11 @@ yes. Set it up only on their yes.
 
 ## Where the files are, word for word
 
-Each time you name a file you made (the page, `closer/today/today.json`), unless you know it is on their own
+When you name a file you made (the page, `closer/today/today.json`), unless you know it is on their own
 computer, say exactly: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download them if
 your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which computer it
-is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the first time you
+make a file in a conversation, and again when you hand the finished work over. In between, the file's name is enough.
 
 ## Never
 

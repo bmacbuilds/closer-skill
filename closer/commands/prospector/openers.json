@@ -27,6 +27,10 @@
     "subject": "Quick idea for {company}",
     "body": "Hi {first},\n\nI went looking for the {company} website and couldn't load it.\n\n{pitch} Worth a 15 minute call?\n\nThanks,\n{me}"
   },
+  "intro": {
+    "subject": "Quick question for {company}",
+    "body": "Hi {first},\n\n{pitch} [fill: reason]\n\nWorth a 15 minute call?\n\nThanks,\n{me}"
+  },
   "generic": {
     "subject": "Quick idea for {company}",
     "body": "Hi {first},\n\nI had an idea for {company}: [fill: idea].\n\n{pitch} Worth a 15 minute call?\n\nThanks,\n{me}"

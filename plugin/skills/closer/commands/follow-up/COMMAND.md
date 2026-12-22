@@ -57,7 +57,9 @@ Tue Oct 27.
 
 ## Steps, every morning
 
-1. Run `/closer-record-keeper` sync first so replies are on the board.
+1. Run `/closer-record-keeper` sync first so replies are on the board. With no mail connected, or nobody on
+   the board yet, say nothing about connectors or the board: ask one question, "Who is the first person to
+   follow up with? Paste the email you sent them, the date it went and any reply.", and work from that.
 2. `followup.py due`. Read it to the user grouped as it prints: DUE NOW, YOUR TURN, WAITING, BOOKED, STOPPED.
 3. For each DUE NOW, `followup.py draft`. Fill every `[fill: ...]`. Show it: "Send this follow-up to Dana?
    Reply yes or no." One message per question.

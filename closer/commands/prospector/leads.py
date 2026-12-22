@@ -160,7 +160,7 @@ def add_leads(data, ranked, top, value, today):
         if email and P.suppressed(data, email):
             skipped.append((r["name"], "on the suppression list"))
             continue
-        cid = P.slug("%s %s" % ((r.get("who") or "").split(" ")[0], r["name"]))
+        cid = P.slug("%s %s" % ((r.get("who") or "team").split(" ")[0], r["name"]))
         if P.find(data["contacts"], cid) or any(c.get("email") == email for c in data["contacts"] if email):
             skipped.append((r["name"], "already on the board"))
             continue
@@ -215,7 +215,7 @@ def bring(data, today, who, company, email=None, website=None, where=None, why=N
     email = (email or "").strip().lower() or None
     if email and P.suppressed(data, email):
         raise ProspectError("%s is on the suppression list. Closer never emails them." % email)
-    cid = P.slug("%s %s" % ((who or "").split(" ")[0], company or who))
+    cid = P.slug("%s %s" % ((who or "team").split(" ")[0], company or who))
     if P.find(data["contacts"], cid) or any(c.get("email") == email for c in data["contacts"] if email):
         raise ProspectError("%s is already on the board." % (who or company))
     deal_id = P.slug("%s %s" % (company, who) if own_deal and company and who else company or who)
@@ -284,7 +284,8 @@ def draft(data, openers, contact_id, gap=None, offer=None):
     t = openers.get(key, openers["generic"])
     me = data.get("me", {})
     what = (offer or me.get("offer") or "[fill: offer]").strip().rstrip(".")
-    fields = {"first": c["name"].split()[0], "company": c.get("company") or c["name"],
+    fields = {"first": "there" if c["name"] == c.get("company") else c["name"].split()[0],
+              "company": c.get("company") or c["name"],
               "short": short_name(c.get("company") or c["name"]),
               "offer": what, "pitch": "%s do %s." % ("We" if me.get("we") else "I", what),
               "me": (me.get("name") or "").split(" ")[0]}

@@ -19,6 +19,11 @@ nothing itself: who is due comes from `/closer-follow-up`'s and `/closer-win-bac
 
 ## 1. Who is due today
 
+**An empty board is day one, not an error.** With no `closer/pipeline.json` and no earlier Closer work in this
+conversation, run nothing and report no failure, no missing file and no folder. Say only "Nobody is on your sales
+board yet, so nothing is due today." Then ask one question, **Where would you like to start?**, with these choices:
+1. Find new customers and write the first email; 2. Follow up with the people I have emailed. Do that work here.
+
 Run `/closer-record-keeper` sync first where their mail is connected, so replies are on the board. Then:
 
 `python3 "<this command's folder>/today.py" round`
@@ -71,10 +76,11 @@ yes. Set it up only on their yes.
 
 ## Where the files are, word for word
 
-Each time you name a file you made (the page, `closer/today/today.json`), unless you know it is on their own
+When you name a file you made (the page, `closer/today/today.json`), unless you know it is on their own
 computer, say exactly: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download them if
 your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which computer it
-is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the first time you
+make a file in a conversation, and again when you hand the finished work over. In between, the file's name is enough.
 
 ## Never
 

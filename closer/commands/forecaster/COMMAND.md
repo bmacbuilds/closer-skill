@@ -42,6 +42,8 @@ real win rate, and the output says so. An unsubscribe from a cold email is not c
 2. `forecast.py health`. Fix what it flags before forecasting: ask the user for a real close date on any
    deal without one, and move or close deals whose date has passed (`/closer-pipeline move`).
 3. `forecast.py month`. Read the three numbers, then the deals that matter most, biggest weighted first.
+   Where `forecast.py` cannot run, work the three numbers out by hand from the board with the stage chances
+   above, show each sum, and label them "worked out by hand, not by the tool".
 4. Say what would move the number: "Juniper's call on Tuesday is worth $1,436 of the likely number;
    prep it with /closer-researcher."
 5. `forecast.py rates` once a month: win rate and days to close.

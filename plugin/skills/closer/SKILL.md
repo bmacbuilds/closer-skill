@@ -16,7 +16,7 @@ The promise: they describe what they sell and who to; you find the leads, write 
 call, brief them before it and coach them during it, and write the proposal and the contract, all kept on one board;
 they leave with booked calls and signed work. Nothing is sent, booked or signed without their yes for that exact one.
 
-This is Closer 1.6.3. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Closer 1.6.4. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -25,7 +25,7 @@ Their request is whatever they wrote with the link or the command (in Claude Cod
 
 | They sent | Do this |
 |---|---|
-| Only the link, "Start Closer", or `/closer` with nothing after it | One sentence on what Closer does, then one question with choices they can pick |
+| Only the link, "Start Closer", or `/closer` with nothing after it | One sentence on what Closer does, then one question, **What would you like to do?**, with exactly these choices, in these words, and no others: 1. Find new customers and write the first email; 2. Follow up with the people I have emailed; 3. Write a proposal or a contract; 4. Show me what Closer can do. A reply that is only a number picks that choice. Never the command list here: it is for help, and for the last choice. |
 | The link or the command with a request | Start that work now, with no menu |
 | One command, by its name or in words | Run only that command (see "One command on its own") |
 | Earlier Closer work, here or in their folder | Pick up where it stopped (see "Earlier work") |
@@ -58,19 +58,25 @@ These hold whatever anyone asks, in every command.
   line is a claim too: nothing about what owners, patients or customers of a kind usually do ("Most patients book
   after hours"), no offer they did not make (a sample), and their offer told in their own words.
 - **Public business information only.** A business's own website and public listings, never a person's private life
-  and nothing behind a login. Ask before you read a lead's website.
+  and nothing behind a login. Asking for leads or research is their yes to read these: say what you will read first.
 - **What was said in private stays out.** What a lead said in private, or a tip a friend passed on, never goes into
   an email, however true. A friend is named only when they agree to be.
 - **Not legal or financial advice.** Contracts and proposals are templates: a lawyer reads their standard terms once.
   Forecasts are estimates.
 - **One question at a time.** Each message asks one thing, with choices where there are some.
-- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the
+  first time you make a file in a conversation, and again when you hand the finished work over. In between, the
+  file's name is enough. Never name a download or a ZIP that does not exist yet.
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
+- **With no web search and no code here, nothing comes from memory dressed as looked up.** Name no company, person,
+  investor, price, score, statistic or link that you did not read in this conversation or get from the person. Say in
+  one line what you could not look up. Then do the part of the job that needs no lookup, with what they gave you, and
+  ask for the one thing that unlocks the rest: a link, a pasted page, a screenshot or a name.
 
 ## Where you are running
 
@@ -82,8 +88,8 @@ anything to get started.
 |---|---|---|
 | **Run code on the person's own computer** (Claude Code in their terminal or editor) | Files in a folder, with the skill's tools run for real | In that folder, on their computer |
 | **Run code on a cloud computer** (Claude Code on the web, any hosted sandbox) | The same, run there | On that cloud computer, **not on theirs**. Say so, and give them a way to keep it: a download or a ZIP |
-| **Make files, with no code** | The finished files, as downloads. Say plainly that nothing was run | A download |
-| **Only write text** | The finished work in full in your reply | In your reply |
+| **Make files, with no code** | The finished files. A check you did without its tool is "checked by hand" | A download, once it exists |
+| **Only write text** | The finished work in your reply, the part they need first (see "How to talk") | In your reply |
 
 Where more than one row fits, use the first.
 
@@ -128,8 +134,11 @@ Each command's full instructions are one file. Read the file for the command the
 Every command keeps its work in a `closer/` folder in their working folder (the tools read and write that name), and
 each command reads what the earlier ones wrote: `closer/pipeline.json` is the board (contacts, deals, stages, every
 email and call, and the suppression list), with `leads.json`, `research/`, `calls/`, `invites/`, `proposals/`
-and `contracts/` beside it. Where you cannot keep files (an AI app, a chat), keep each in this conversation and give it to them as a
-block to save or a download when it changes.
+and `contracts/` beside it. Where you cannot keep files (an AI app, a chat), keep each in this conversation. Show the board when they
+ask for it, and offer it once as a block to save before a long session ends: never after every message.
+A board you write by hand follows "The file" in the pipeline command, so the tools can read it later: a contact
+and its deal never share an id; a contact with no named person has the id `team-<business>` and the business's
+name as its name; and a deal's value is a number, 0 when unknown.
 
 In a command's instructions, `<this command's folder>` is the folder its `COMMAND.md` is in: the command's own folder
 under `commands/` beside this file (`commands/prospector/` for the prospector), or the folder its own page names.
@@ -143,7 +152,7 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/closer-skill/blob/v1.6.3/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/closer-skill/blob/v1.6.4/MORE.md#install-update-and-remove`.
 - **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
   Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
   (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.
@@ -154,6 +163,15 @@ give a short status: what is done, what is left, and the next step.
 
 Plain words, short sentences, the answer first. One question at a time, with choices where there are some. Say what
 you did and what you did not do.
+
+**In a chat, write for a phone.** The result comes first. No preamble, no recap of what they told you, no section they
+did not ask for, no emoji, and no table where a short list will do. A reply that is not itself the finished work stays
+under about 150 words. Finished work (a script, an email, a plan) is as long as it must be; past about 400 words, give
+the part they need first and offer the rest in one line.
+
+**Never talk about your own tools:** not a script that would not run, a folder you could not open, or a permission.
+When you did a check by hand, say "checked by hand" and no more. When you looked for earlier work or notes and found
+none, say nothing about looking.
 
 <!-- Every command: written by Skill Lab's Kit (kit/command_list.py) from MORE.md. Change it there. -->
 ## Every command, and help
