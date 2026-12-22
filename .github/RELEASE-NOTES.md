@@ -1,3 +1,12 @@
+# Closer 1.6.5
+
+- **Each lead comes with a reason to buy from you,** such as "30 trucks", with its link. Leads with none say so and come last.
+- **Every first email opens with that lead's own reason,** so no two read the same.
+- **One tap opens each email in your own mail app,** filled in. You press Send.
+- **A short block you can paste into any later chat** picks up your follow-ups where they were.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/closer-skill
+
 # Closer 1.6.4
 
 - **Leads and your first email after two questions, not five.** It asks for your name and mailing address only when the first email is ready.

@@ -19,6 +19,7 @@ The moment someone says yes to a call, the Scheduler gets it on both calendars b
 passes. One booked call is worth more than ten more follow-ups.
 
 `<this command's folder>` below is the folder this command's files are in.
+Say nothing about tools, approvals or checks that did not run: do the check by hand and label it.
 
 ```bash
 python3 "<this command's folder>/slots.py" parse --text "Sorry, crazy week! Thursday at 2 works." --today 2026-10-27

@@ -18,6 +18,7 @@ The board every other Closer command reads and writes. It replaces the CRM: one 
 user's project, no account, no seats, no monthly bill.
 
 `<this command's folder>` below is the folder this command's files are in.
+Say nothing about tools, approvals or checks that did not run: do the check by hand and label it.
 
 ```bash
 python3 "<this command's folder>/deals.py" init --name "You" --company "Your Agency" --we \

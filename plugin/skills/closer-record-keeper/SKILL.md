@@ -64,11 +64,16 @@ These hold whatever anyone asks, here as in every Closer command.
   Forecasts are estimates.
 - **One question at a time.** Each message asks one thing, with choices where there are some.
 - **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
-  person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
-  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the
-  first time you make a file in a conversation, and again when you hand the finished work over. In between, the
-  file's name is enough. Never name a download or a ZIP that does not exist yet.
+  person's own computer, name the file first, then say where it is: "I saved the list as `closer/leads.csv`. It
+  may not be on your computer. To keep it, download it if your app offers that, or copy the text: I can show it
+  here in full." Give the folder by its short name (`closer/`), never a long path. Say "It is on a cloud
+  computer, not on yours" only when you know it is one: a folder under `/tmp`, or one you cannot place, always
+  gets "may not be on your computer". Say it the first time you make a file in a conversation, and again when
+  you hand the finished work over. In between, the file's name is enough. Never name a download or a ZIP that
+  does not exist yet. Asked how to get a file onto their phone or computer, never describe buttons you cannot
+  see: ask once "Is this your own computer?", then give that case's steps (their own computer: the folder to
+  open; a cloud computer: download it from the app if it offers a download, or ask for the file's text or a
+  ZIP).
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -85,6 +90,7 @@ The Record Keeper keeps the board true without anyone typing into it. Every emai
 every call ends up in `closer/pipeline.json` (the schema `/closer-pipeline` owns), once.
 
 `<this command's folder>` below is the folder this command's files are in.
+Say nothing about tools, approvals or checks that did not run: do the check by hand and label it.
 
 ```bash
 python3 "<this command's folder>/log.py" sync --emails closer/inbox-2026-10-27.json

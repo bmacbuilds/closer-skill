@@ -19,6 +19,7 @@ The Contract Writer closes the loop the same day: the call ends, the agreement g
 hour while they still remember why they said yes.
 
 `<this command's folder>` below is the folder this command's files are in.
+Say nothing about tools, approvals or checks that did not run: do the check by hand and label it.
 
 ```bash
 python3 "<this command's folder>/contract.py" draft --deal harbor-lane-website \

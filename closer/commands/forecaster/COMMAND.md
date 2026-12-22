@@ -18,6 +18,7 @@ The Forecaster answers the question every owner asks on Monday: how much money i
 this month? It shows its working, so the number can be trusted or argued with.
 
 `<this command's folder>` below is the folder this command's files are in.
+Say nothing about tools, approvals or checks that did not run: do the check by hand and label it.
 
 ```bash
 python3 "<this command's folder>/forecast.py" month --month 2026-11 --today 2026-10-29

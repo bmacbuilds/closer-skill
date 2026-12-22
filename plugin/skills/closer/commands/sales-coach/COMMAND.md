@@ -21,6 +21,7 @@ The coach sits beside the user on a live call, reads the captions as they appear
 question the whole time: what do I say next? It never speaks on the call. It only shows the user a card.
 
 `<this command's folder>` below is the folder this command's files are in.
+Say nothing about tools, approvals or checks that did not run: do the check by hand and label it.
 
 ```bash
 python3 "<this command's folder>/coach.py" listen --captions closer/calls/live.txt --me You

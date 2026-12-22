@@ -16,7 +16,7 @@ The promise: they describe what they sell and who to; you find the leads, write 
 call, brief them before it and coach them during it, and write the proposal and the contract, all kept on one board;
 they leave with booked calls and signed work. Nothing is sent, booked or signed without their yes for that exact one.
 
-This is Closer 1.6.4. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Closer 1.6.5. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -65,11 +65,16 @@ These hold whatever anyone asks, in every command.
   Forecasts are estimates.
 - **One question at a time.** Each message asks one thing, with choices where there are some.
 - **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
-  person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
-  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the
-  first time you make a file in a conversation, and again when you hand the finished work over. In between, the
-  file's name is enough. Never name a download or a ZIP that does not exist yet.
+  person's own computer, name the file first, then say where it is: "I saved the list as `closer/leads.csv`. It
+  may not be on your computer. To keep it, download it if your app offers that, or copy the text: I can show it
+  here in full." Give the folder by its short name (`closer/`), never a long path. Say "It is on a cloud
+  computer, not on yours" only when you know it is one: a folder under `/tmp`, or one you cannot place, always
+  gets "may not be on your computer". Say it the first time you make a file in a conversation, and again when
+  you hand the finished work over. In between, the file's name is enough. Never name a download or a ZIP that
+  does not exist yet. Asked how to get a file onto their phone or computer, never describe buttons you cannot
+  see: ask once "Is this your own computer?", then give that case's steps (their own computer: the folder to
+  open; a cloud computer: download it from the app if it offers a download, or ask for the file's text or a
+  ZIP).
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -96,16 +101,18 @@ Where more than one row fits, use the first.
 - **Their computer or a cloud computer?** Go by what your setting or the person tells you. Without that, a folder
   under their own user folder (such as `/Users/<name>`, `C:\Users\<name>` or `/home/<name>`) is on their computer,
   and a container or sandbox (such as `/home/user`, `/workspace` or `/mnt/data`), or a note that you run remotely, is
-  a cloud computer. A folder under `/tmp`, or one you cannot place, could be either: say where the files are and how
-  to get them.
+  a cloud computer. A folder under `/tmp`, or one you cannot place, could be either: it "may not be on your
+  computer", never "is on a cloud computer".
 - **On a phone:** short messages, one question at a time, and choices they can tap. Never a terminal command.
-- **Then, once, the levels.** In a chat, on a phone or a computer, after their first finished result, tell them
-  in two short lines what more they can have, then carry on. They go at the very end of that message, after
-  everything else, and never in a message that shows a draft and asks about it: then they wait for the next
-  message that asks nothing. Nothing here changes your first reply, and you never look for anything to decide
-  it: leave out the first line only if they have told you Closer is saved in their app.
+- **Then, once, the levels.** Where you run code for them (Claude Code), show neither line: they have the full
+  skill already. Where a reply would have ended on those lines, it ends on one next step instead. In a chat
+  app, on a phone or a computer, after their first finished result, tell them in two short lines what more
+  they can have, then carry on. They go at the very end of that message, after everything else, and never in
+  a message that shows a draft and asks about it: then they wait for the next message that asks nothing.
+  Nothing here changes your first reply, and you never look for anything to decide it: in a chat app, leave
+  out the first line only if they have told you Closer is saved in their app.
   > Keep Closer in your Claude app, on your phone too: start a new chat, paste
-  > https://github.com/bmacbuilds/closer-skill/releases/download/v1.6.4/closer-1.6.4.zip and say "Download this and
+  > https://github.com/bmacbuilds/closer-skill/releases/download/v1.6.5/closer-1.6.5.zip and say "Download this and
   > install it as a skill", then tap Save.
   >
   > On a computer with Claude Code, Closer runs its own helpers for you: the lead finder, the record keeper,
@@ -117,8 +124,8 @@ Where more than one row fits, use the first.
   it: never all of them at the start, and never again what you already read in this conversation.
 - **Closer is not installed here** (you were given the GitHub link, this file was saved on its own in an AI app,
   or `${CLAUDE_SKILL_DIR}` does not open): read each file named below from this release instead. Replace
-  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/closer-skill/blob/v1.6.4/closer/`.
-  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.6.4/closer/`.
+  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/closer-skill/blob/v1.6.5/closer/`.
+  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.6.5/closer/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page where that is safe, and ask
   the person only if you must. Never use another release's files, and never invent what a file says.
 
@@ -160,15 +167,17 @@ under `commands/` beside this file (`commands/prospector/` for the prospector), 
 ## Earlier work
 
 Before starting anything new, look for Closer work already done: in this conversation, and in their folder. If you
-find it, say in one line what is done, and pick up from there instead of starting again. Before a long session ends,
-give a short status: what is done, what is left, and the next step.
+find it, say in one line what is done, and pick up from there instead of starting again. A pasted block that
+starts "Closer follow-ups" is their board from an earlier chat: read the follow-up command, ask nothing the
+block answers, and say who is due today. Before a long session ends, give a short status: what is done, what
+is left, and the next step.
 
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/closer-skill/blob/v1.6.4/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/closer-skill/blob/v1.6.5/MORE.md#install-update-and-remove`.
 - **The Claude app:** Claude cannot save a skill to their account by itself, so never say it did. Give them
-  the ZIP, https://github.com/bmacbuilds/closer-skill/releases/download/v1.6.4/closer.zip, and the steps: **Customize → Skills → Upload**, then
+  the ZIP, https://github.com/bmacbuilds/closer-skill/releases/download/v1.6.5/closer.zip, and the steps: **Customize → Skills → Upload**, then
   choose the file. On a phone they can instead paste that link into a new chat, say "Download this and install it
   as a skill", then tap Save. To update, the newest ZIP, the same way.
 - **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →

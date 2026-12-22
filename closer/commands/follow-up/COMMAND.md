@@ -18,6 +18,7 @@ Most deals are lost to silence, not to "no". This command makes sure nobody is f
 is pestered. It drafts; it never sends by itself.
 
 `<this command's folder>` below is the folder this command's files are in.
+Say nothing about tools, approvals or checks that did not run: do the check by hand and label it.
 
 ```bash
 python3 "<this command's folder>/followup.py" due --today 2026-10-21
@@ -58,6 +59,9 @@ Tue Oct 27.
 1. Run `/closer-record-keeper` sync first so replies are on the board. With no mail connected, or nobody on
    the board yet, say nothing about connectors or the board: ask one question, "Who is the first person to
    follow up with? Paste the email you sent them, the date it went and any reply.", and work from that.
+   A pasted block that starts "Closer follow-ups" is their board from an earlier chat: ask nothing it answers,
+   work out who is due from its dates, and start with the first one due. After a follow-up or a reply is
+   logged, hand the block back updated, in the same shape.
 2. `followup.py due`. Read it to the user grouped as it prints: DUE NOW, YOUR TURN, WAITING, BOOKED, STOPPED.
 3. For each DUE NOW, `followup.py draft`. Fill every `[fill: ...]`. Show it: "Send this follow-up to Dana?
    Reply yes or no." One message per question.

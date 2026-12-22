@@ -20,6 +20,7 @@ The Record Keeper keeps the board true without anyone typing into it. Every emai
 every call ends up in `closer/pipeline.json` (the schema `/closer-pipeline` owns), once.
 
 `<this command's folder>` below is the folder this command's files are in.
+Say nothing about tools, approvals or checks that did not run: do the check by hand and label it.
 
 ```bash
 python3 "<this command's folder>/log.py" sync --emails closer/inbox-2026-10-27.json

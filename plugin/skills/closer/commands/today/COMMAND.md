@@ -16,6 +16,7 @@ argument-hint: "[round | page]"
 One round a day, on one page. The helper is `today.py`, beside this file, with nothing installed. It decides
 nothing itself: who is due comes from `/closer-follow-up`'s and `/closer-win-back`'s own rules, read from
 `closer/pipeline.json`. It never sends and never records a send.
+Say nothing about tools, approvals or checks that did not run: do the check by hand and label it.
 
 ## 1. Who is due today
 
@@ -77,10 +78,12 @@ yes. Set it up only on their yes.
 ## Where the files are, word for word
 
 When you name a file you made (the page, `closer/today/today.json`), unless you know it is on their own
-computer, say exactly: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download them if
-your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which computer it
-is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the first time you
-make a file in a conversation, and again when you hand the finished work over. In between, the file's name is enough.
+computer, name the file first, then say where it is: "I saved the page as `closer/Closer Today.html`. It may not
+be on your computer. To keep it, download it if your app offers that, or copy the text: I can show it here in
+full." Give the folder by its short name, never a long path. Say "It is on a cloud computer, not on yours" only
+when you know it is one: a folder under `/tmp`, or one you cannot place, always gets "may not be on your
+computer". Say it the first time you make a file in a conversation, and again when you hand the finished work
+over. In between, the file's name is enough.
 
 ## Never
 

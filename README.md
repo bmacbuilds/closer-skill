@@ -4,6 +4,8 @@ Your small sales team in Claude or ChatGPT: leads, first emails, follow-ups, pro
 
 Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
 
+Bonus: claim your free AI Bio so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
+
 ## What would you like to do?
 
 1. **Find new customers and write the first email.** Say what you sell and who buys it. It drafts; nothing is sent until you say yes.
@@ -11,7 +13,7 @@ Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
 3. **Write a proposal or a contract.** Say who it is for and what you are offering. It drafts; nothing is sent until you say yes.
 4. **Show me what Closer can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.6.4/closer/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/closer-skill/v1.6.5/closer/SKILL.md
 
 **What it sends:** nothing to us. Closer has no server, no account, no analytics and no tracking.
 

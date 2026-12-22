@@ -19,6 +19,7 @@ argument-hint: "[list | draft <deal>]"
 time, with a reason to talk. It never chases anyone who said no.
 
 `<this command's folder>` below is the folder this command's files are in.
+Say nothing about tools, approvals or checks that did not run: do the check by hand and label it.
 
 ```bash
 python3 "<this command's folder>/winback.py" list --today 2026-10-29
